@@ -1,0 +1,29 @@
+#include <iostream>
+using namespace std;
+
+class Sphere {
+private:
+    double radius;
+
+public:
+    Sphere(double r) {
+        radius = r;
+    }
+
+    double calculateVolume() {
+        return (4.0 / 3.0) * 3.14159 * radius * radius * radius;
+    }
+};
+
+int main() {
+    double r;
+    cout << "Enter the radius of the sphere: ";
+    cin >> r;
+
+    Sphere sphere(r);
+    double volume = sphere.calculateVolume();
+
+    cout << "Volume of the sphere with radius " << r << " units is: " << volume << " cubic units." << endl;
+
+    return 0;
+}

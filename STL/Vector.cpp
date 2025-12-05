@@ -1,0 +1,11 @@
+#include <vector>
+#include <iostream>
+using namespace std;
+int main() {
+    vector<int> vec{1,2,3,4,5};
+    vec.push_back(10);
+    for (int i = 0; i < vec.size(); ++i) {
+        cout << vec[i] << " ";
+    }
+    return 0;
+}

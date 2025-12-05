@@ -1,0 +1,31 @@
+cd C:\Users\choto\OneDrive\Documents\NetBeansProjects\is10; "JAVA_HOME=C:\\Program Files\\Java\\jdk-22" cmd /c "\"C:\\Program Files\\NetBeans-22\\netbeans\\java\\maven\\bin\\mvn.cmd\" -Dexec.vmArgs= \"-Dexec.args=${exec.vmArgs} -classpath %classpath ${exec.mainClass} ${exec.appArgs}\" -Dexec.appArgs= -Dexec.mainClass=lab.is10.Is10 \"-Dexec.executable=C:\\Program Files\\Java\\jdk-22\\bin\\java.exe\" \"-Dmaven.ext.class.path=C:\\Program Files\\NetBeans-22\\netbeans\\java\\maven-nblib\\netbeans-eventspy.jar\" --no-transfer-progress process-classes org.codehaus.mojo:exec-maven-plugin:3.1.0:exec"
+Scanning for projects...
+
+------------------------------< Lab:is10 >------------------------------
+Building is10 1.0-SNAPSHOT
+  from pom.xml
+--------------------------------[ jar ]---------------------------------
+
+--- resources:3.3.1:resources (default-resources) @ is10 ---
+skip non existing resourceDirectory C:\Users\choto\OneDrive\Documents\NetBeansProjects\is10\src\main\resources
+
+--- compiler:3.11.0:compile (default-compile) @ is10 ---
+Changes detected - recompiling the module! :source
+Compiling 1 source file with javac [debug target 22] to target\classes
+
+--- exec:3.1.0:exec (default-cli) @ is10 ---
+Enter a number:
+5
+The number is less than 10
+Enter a number:
+11
+The number is Greater than 10
+Enter a number:
+10
+The number is 10
+------------------------------------------------------------------------
+BUILD SUCCESS
+------------------------------------------------------------------------
+Total time:  7.963 s
+Finished at: 2024-08-27T10:53:47+06:00
+------------------------------------------------------------------------
